@@ -1,0 +1,13 @@
+# Derived local SQLite index and lock files (regenerable from Markdown sources)
+.cache/
+
+# Local environment and OS files
+.env
+.env.local
+.DS_Store
+Thumbs.db
+
+# Editor / tool temporary directories
+.orca-preparing/
+tmp/
+node_modules/

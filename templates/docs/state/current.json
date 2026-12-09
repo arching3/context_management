@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "updated_at": "{{TODAY}}",
+  "timezone": "UTC",
+  "summary": ["Memory system installed; no project work recorded yet."],
+  "next": ["Describe the first concrete task."],
+  "unknowns": ["See docs/state/open-items.md"],
+  "sources": {
+    "state": "docs/state/current.md",
+    "open_items": "docs/state/open-items.md"
+  },
+  "source_sha256": {
+    "state": "",
+    "open_items": ""
+  }
+}
